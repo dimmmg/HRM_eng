@@ -1,0 +1,15 @@
+.env
+service_account.json
+
+.venv/
+venv/
+env/
+
+logs/
+*.log
+__pycache__/
+*.pyc
+
+*.sqlite3
+
+bot.sh
